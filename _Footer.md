@@ -1,3 +1,1 @@
-
-***
-COSSB is Open Source Software Project from Nsynapse Inc.
+This project is supported by [Nsynapse Inc](http://nsynapse.com).
