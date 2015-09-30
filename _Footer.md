@@ -1,1 +1,1 @@
-This project is supported by [Nsynapse Inc](http://nsynapse.com).
+This project is supported by [Nsynapse Inc](http://nsynapse.com) since 2015.
