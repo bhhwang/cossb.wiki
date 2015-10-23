@@ -5,7 +5,7 @@ COSSB(Component-based Open & Simple Service Broker)는 지역 네트워크망(LA
 * 컴포넌트 기반으로 기능의 확장성 제공
 
 ##라이선스 정책
-본 소프트웨어는 오픈 소스(3-clause BSD license)이며, 자유롭게 수정, 배포가 가능합니다. 단, 제공하는 컴포넌트들은 사용되는 라이브러리의 라이선스 정책에 따릅니다.
+
 
 ##Contact
 * [Byunghun Hwang](bhhwang@nsynapse.com)
